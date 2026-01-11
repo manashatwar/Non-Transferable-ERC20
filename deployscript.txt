@@ -1,0 +1,145 @@
+[⠑] Compiling...
+No files changed, compilation skipped
+Traces:
+  [1336610] DeployScoreToken::run()
+    ├─ [0] VM::envUint("PRIVATE_KEY") [staticcall]
+    │   └─ ← [Return] <env var value>
+    ├─ [0] VM::addr(<pk>) [staticcall]
+    │   └─ ← [Return] 0x14c6782a775f504843BD5059F97A329Ac37e17c6
+    ├─ [0] VM::envAddress("X402_EXECUTOR_ADDRESS") [staticcall]
+    │   └─ ← [Revert] vm.envAddress: failed parsing $X402_EXECUTOR_ADDRESS as type `address`: parser error:
+$X402_EXECUTOR_ADDRESS
+^
+invalid string length
+    ├─ [0] console::log("Warning: X402_EXECUTOR_ADDRESS not set. You'll need to grant role manually.") [staticcall]
+    │   └─ ← [Stop]
+    ├─ [0] console::log("=== ScoreToken Deployment ===") [staticcall]
+    │   └─ ← [Stop]
+    ├─ [0] console::log("Deployer:", 0x14c6782a775f504843BD5059F97A329Ac37e17c6) [staticcall]
+    │   └─ ← [Stop]
+    ├─ [0] console::log("Chain ID:", 10143 [1.014e4]) [staticcall]
+    │   └─ ← [Stop]
+    ├─ [0] console::log("") [staticcall]
+    │   └─ ← [Stop]
+    ├─ [0] VM::startBroadcast(<pk>)
+    │   └─ ← [Return]
+    ├─ [1256731] → new ScoreToken@0xFea9868391EaB5204dcac3a4A416366B5F54B3C3
+    │   ├─ emit RoleGranted(role: 0x0000000000000000000000000000000000000000000000000000000000000000, account: 0x14c6782a775f504843BD5059F97A329Ac37e17c6, sender: 0x14c6782a775f504843BD5059F97A329Ac37e17c6)
+    │   ├─ emit RoleAdminChanged(role: 0x5e226c97e18028bb0c52d1f4c1dc778cbd0ac836f60373f99d9a413fb5b1a725, previousAdminRole: 0x0000000000000000000000000000000000000000000000000000000000000000, newAdminRole: 0x0000000000000000000000000000000000000000000000000000000000000000)
+    │   └─ ← [Return] 5904 bytes of code
+    ├─ [0] console::log("ScoreToken deployed at:", ScoreToken: [0xFea9868391EaB5204dcac3a4A416366B5F54B3C3]) [staticcall] 
+    │   └─ ← [Stop]
+    ├─ [0] VM::stopBroadcast()
+    │   └─ ← [Return]
+    ├─ [0] console::log("") [staticcall]
+    │   └─ ← [Stop]
+    ├─ [0] console::log("=== Deployment Summary ===") [staticcall]
+    │   └─ ← [Stop]
+    ├─ [0] console::log("Contract Address:", ScoreToken: [0xFea9868391EaB5204dcac3a4A416366B5F54B3C3]) [staticcall]       
+    │   └─ ← [Stop]
+    ├─ [1375] ScoreToken::name() [staticcall]
+    │   └─ ← [Return] "ScoreToken"
+    ├─ [0] console::log("Token Name:", "ScoreToken") [staticcall]
+    │   └─ ← [Stop]
+    ├─ [1418] ScoreToken::symbol() [staticcall]
+    │   └─ ← [Return] "SCR"
+    ├─ [0] console::log("Token Symbol:", "SCR") [staticcall]
+    │   └─ ← [Stop]
+    ├─ [427] ScoreToken::decimals() [staticcall]
+    │   └─ ← [Return] 18
+    ├─ [0] console::log("Decimals:", 18) [staticcall]
+    │   └─ ← [Stop]
+    ├─ [0] console::log("Admin:", 0x14c6782a775f504843BD5059F97A329Ac37e17c6) [staticcall]
+    │   └─ ← [Stop]
+    ├─ [0] console::log("") [staticcall]
+    │   └─ ← [Stop]
+    ├─ [0] console::log("=== Verification ===") [staticcall]
+    │   └─ ← [Stop]
+    ├─ [351] ScoreToken::DEFAULT_ADMIN_ROLE() [staticcall]
+    │   └─ ← [Return] 0x0000000000000000000000000000000000000000000000000000000000000000
+    ├─ [1188] ScoreToken::hasRole(0x0000000000000000000000000000000000000000000000000000000000000000, 0x14c6782a775f504843BD5059F97A329Ac37e17c6) [staticcall]
+    │   └─ ← [Return] true
+    ├─ [2522] ScoreToken::totalSupply() [staticcall]
+    │   └─ ← [Return] 0
+    ├─ [0] console::log("All checks passed!") [staticcall]
+    │   └─ ← [Stop]
+    ├─ [0] console::log("") [staticcall]
+    │   └─ ← [Stop]
+    ├─ [0] console::log("=== Next Steps ===") [staticcall]
+    │   └─ ← [Stop]
+    ├─ [0] console::log("1. Grant X402_EXECUTOR_ROLE to your x402 system") [staticcall]
+    │   └─ ← [Stop]
+    ├─ [0] console::log("2. Verify contract on block explorer if not auto-verified") [staticcall]
+    │   └─ ← [Stop]
+    ├─ [0] console::log("3. Test minting with x402 executor address") [staticcall]
+    │   └─ ← [Stop]
+    ├─ [0] console::log("4. Verify transfers are disabled by attempting a transfer") [staticcall]
+    │   └─ ← [Stop]
+    └─ ← [Stop]
+
+
+Script ran successfully.
+
+== Logs ==
+  Warning: X402_EXECUTOR_ADDRESS not set. You'll need to grant role manually.
+  === ScoreToken Deployment ===
+  Deployer: 0x14c6782a775f504843BD5059F97A329Ac37e17c6
+  Chain ID: 10143
+
+  ScoreToken deployed at: 0xFea9868391EaB5204dcac3a4A416366B5F54B3C3
+
+  === Deployment Summary ===
+  Contract Address: 0xFea9868391EaB5204dcac3a4A416366B5F54B3C3
+  Token Name: ScoreToken
+  Token Symbol: SCR
+  Decimals: 18
+  Admin: 0x14c6782a775f504843BD5059F97A329Ac37e17c6
+
+  === Verification ===
+  All checks passed!
+
+  === Next Steps ===
+  1. Grant X402_EXECUTOR_ROLE to your x402 system
+  2. Verify contract on block explorer if not auto-verified
+  3. Test minting with x402 executor address
+  4. Verify transfers are disabled by attempting a transfer
+
+## Setting up 1 EVM.
+==========================
+Simulated On-chain Traces:
+
+  [1256731] → new ScoreToken@0xFea9868391EaB5204dcac3a4A416366B5F54B3C3
+    ├─ emit RoleGranted(role: 0x0000000000000000000000000000000000000000000000000000000000000000, account: 0x14c6782a775f504843BD5059F97A329Ac37e17c6, sender: 0x14c6782a775f504843BD5059F97A329Ac37e17c6)
+    ├─ emit RoleAdminChanged(role: 0x5e226c97e18028bb0c52d1f4c1dc778cbd0ac836f60373f99d9a413fb5b1a725, previousAdminRole: 0x0000000000000000000000000000000000000000000000000000000000000000, newAdminRole: 0x0000000000000000000000000000000000000000000000000000000000000000)
+    └─ ← [Return] 5904 bytes of code
+
+
+==========================
+
+Chain 10143
+
+Estimated gas price: 201.000000001 gwei
+
+Estimated total gas used for script: 1896308
+
+Estimated amount required: 0.381157908001896308 ETH
+
+==========================
+
+##### monad-testnet
+✅  [Success] Hash: 0x162d5f412452d739c0c7641f2f153fb8420a27b6c134471b5ff80b8d10d006a6
+Contract Address: 0xFea9868391EaB5204dcac3a4A416366B5F54B3C3
+Block: 5456239
+Paid: 0.191527108001896308 ETH (1896308 gas * 101.000000001 gwei)
+
+✅ Sequence #1 on monad-testnet | Total Paid: 0.191527108001896308 ETH (1896308 gas * avg 101.000000001 gwei)             
+                                                                                                                          
+                                                                                                                          
+==========================
+
+ONCHAIN EXECUTION COMPLETE & SUCCESSFUL.
+
+Transactions saved to: /mnt/c/Users/manis/OneDrive/Desktop/non transferable erc 20 token/broadcast/DeployScoreToken.s.sol/10143/run-latest.json
+
+Sensitive values saved to: /mnt/c/Users/manis/OneDrive/Desktop/non transferable erc 20 token/cache/DeployScoreToken.s.sol/10143/run-latest.json
+
